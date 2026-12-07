@@ -1,13 +1,13 @@
 # 👋 Hi, I'm Shravani Purohit
 
-### 🤖 AI Engineer | Machine Learning Student
+### 🤖 AI Engineering | Machine Learning Student
 
 I’m an **AI Engineering student** passionate about Artificial Intelligence, Machine Learning, Deep Learning, and building intelligent solutions for real-world problems.
 
 I enjoy exploring modern AI technologies, developing practical projects, and continuously improving my technical skills.
 
 ---
-
+A
 ## 🚀 About Me
 
 * 🎓 AI Engineering / Machine Learning Student
