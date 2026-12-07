@@ -7,7 +7,7 @@ I’m an **AI Engineering student** passionate about Artificial Intelligence, Ma
 I enjoy exploring modern AI technologies, developing practical projects, and continuously improving my technical skills.
 
 ---
-A
+
 ## 🚀 About Me
 
 * 🎓 AI Engineering / Machine Learning Student
